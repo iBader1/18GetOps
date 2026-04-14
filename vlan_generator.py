@@ -5,6 +5,7 @@ For DevNet 200-901 (Network Programmability)
 """
 # text to se
 
+
 def generate_vlan_config(vlan_id, vlan_name, interface=None):
     """
     Generate Cisco IOS VLAN configuration commands
@@ -126,3 +127,5 @@ if __name__ == "__main__":
             f.write(cmd + "\n")
 
     print(f"Configuration saved to: {output_file}")
+
+print(5)

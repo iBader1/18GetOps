@@ -1,1 +1,8 @@
-null
+- device:
+  cisco_ios
+  cisco_nxos = "cisco_nxos"
+  switch 
+ firewall 
+device2: 
+ CUCM
+
